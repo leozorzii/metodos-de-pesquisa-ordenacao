@@ -5,7 +5,12 @@ import model.Ordenacao;
 import model.Util;
 
 /**
- * Orquestra o fluxo entre a view e o modelo
+ * Orquestra o fluxo entre a view e o modelo.
+ *
+ * <p>Mantém a lista de números em memória, solicita o carregamento do arquivo,
+ * escolhe o algoritmo de ordenação e devolve as métricas (comparações e trocas)
+ * para exibição na interface.</p>
+ *
  */
 public class Controller {
 
@@ -21,6 +26,7 @@ public class Controller {
      * dados de um arquivo anterior com o novo carregamento.</p>
      *
      * @param nomeArquivo Caminho e nome do arquivo texto com um inteiro por linha.
+     * @return {@code true} se o arquivo foi carregado com sucesso; {@code false} se houve erro.
      */
     public boolean carregarArquivo(String nomeArquivo) {
         listaNumeros.clear();
@@ -59,7 +65,6 @@ public class Controller {
      *
      * <p>Usado pelo botão Limpar da view para recomeçar o experimento
      * sem resíduos da execução anterior.</p>
-     *
      */
     public void limparLista() {
         listaNumeros.clear();
