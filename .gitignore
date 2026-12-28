@@ -8,3 +8,4 @@ __pycache__/
 # Ambientes virtuais
 .venv/
 venv/
+/aula08/HashMap/build/
